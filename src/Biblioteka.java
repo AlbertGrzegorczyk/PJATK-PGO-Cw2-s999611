@@ -48,11 +48,13 @@ public class Biblioteka {
         return null;
     }
     public int zwrocLiczbeDostepnychKsiazek(){
+        int liczbaDostepnychKsiazek = 0;
         for(int i = 0; i < liczbaKsiazek; i++) {
             Ksiazka ksiazka = ksiazki[i];
-            if(ksiazka.isCzyDostepna()){
+            if(ksiazka.getCzyDostepna()){
                 liczbaDostepnychKsiazek++;
             }
         }
+        return liczbaDostepnychKsiazek;
     }
 }
