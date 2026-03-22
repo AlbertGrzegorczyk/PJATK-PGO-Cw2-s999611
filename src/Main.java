@@ -11,6 +11,16 @@ public class Main {
         ksiazka1.zwroc();
         ksiazka1.wypiszInfo();
 
+        System.out.println();
+
+        Czytelnik czytelnik1 = new Czytelnik("Kacper", "Kowalski", "12341231", 2);
+        czytelnik1.wypiszDane();
+        czytelnik1.zmiejszLiczbeWypozyczen();
+        czytelnik1.wypiszDane();
+        czytelnik1.zwiekszLiczbeWypozyczen();
+        czytelnik1.wypiszDane();
+        czytelnik1.zmiejszLiczbeWypozyczen();
+        czytelnik1.wypiszDane();
     }
 
 }
