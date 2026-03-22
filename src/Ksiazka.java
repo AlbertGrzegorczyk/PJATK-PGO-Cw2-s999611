@@ -36,4 +36,19 @@ public class Ksiazka {
         czyDostepna = true;
     }
 
+    public void setTytul(String tytul) {
+        this.tytul = tytul;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public void setLiczbaStron(int liczbaStron) {
+        this.liczbaStron = liczbaStron;
+    }
+
+    public void setCzyDostepna(boolean czyDostepna) {
+        this.czyDostepna = czyDostepna;
+    }
 }

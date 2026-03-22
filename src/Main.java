@@ -6,7 +6,7 @@ public class Main {
         Ksiazka ksiazka4 = new Ksiazka("harry potter", "Ja", 150, true );
 
         ksiazka1.wypiszInfo();
-        ksiazka2.wypozycz();
+        ksiazka1.wypozycz();
         ksiazka1.wypiszInfo();
         ksiazka1.zwroc();
         ksiazka1.wypiszInfo();
@@ -21,6 +21,9 @@ public class Main {
         czytelnik1.wypiszDane();
         czytelnik1.zmiejszLiczbeWypozyczen();
         czytelnik1.wypiszDane();
-    }
 
+
+        Biblioteka biblioteka = new Biblioteka(1);
+        biblioteka.dodajKsiazke(ksiazka1);
+    }
 }
